@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let dinero=prompt("Ingrese su cantidad de dinero");
+        if (dinero<500) {
+            console.log("Solo podés comprar un caramelo");
+        } else if (dinero>=500 && dinero<1500) {
+            console.log("Podés comprar una gaseosa");
+        } else if (dinero>=1500 && dinero<3000) {
+            console.log("Podés comprar un alfajor o una chocolatada");
+        } else if (dinero<=3000) {
+            console.log("Podés comprar una combo de merienda");
+        }
+    </script>
+</body>
+</html>
